@@ -38,7 +38,7 @@ fbq('track','PageView');
 --priceOld:#DC2626;--priceNow:#15803D;--priceBoxBg:#FFF7ED;--priceBoxBorder:#F97316;--offerCardBorder:#F97316;--savingsBadgeBg:#FACC15;--savingsBadgeText:#422006;
 --cardBorder:#E7E5E4;--cardBorderWarm:#FED7AA;--cardHardShadow:#FED7AA;--faqIconBg:#16A34A;--faqIconText:#FFFFFF;--guaranteeBg:#FFF7ED;--footerBg:#064E3B;--footerText:#FFFFFF;
 --fontHeading:"Poppins",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--fontBody:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
---h1Hero:clamp(22px,6.2vw,30px);--heroSub:clamp(15px,4.2vw,18px);--h2:clamp(23px,6.2vw,30px);--h3:18px;--body:17px;--small:14px;--topbar:13.5px;--button:clamp(16px,4.6vw,19px);--priceNowSize:clamp(52px,15vw,64px);--priceOldSize:18px;
+--h1Hero:clamp(22px,6.2vw,30px);--heroSub:clamp(14px,3.846vw,18px);--h2:clamp(23px,6.2vw,30px);--h3:18px;--body:17px;--small:14px;--topbar:13.5px;--button:clamp(16px,4.6vw,19px);--priceNowSize:clamp(52px,15vw,64px);--priceOldSize:18px;
 --radiusSm:8px;--radiusMd:12px;--radiusLg:16px;--radiusXl:20px;--radiusPill:999px;
 --shadowCard:0 6px 18px rgba(6,78,59,.10);--shadowHard:4px 4px 0 #FED7AA;--shadowCta:0 5px 0 #0F6B31,0 10px 24px rgba(22,163,74,.38);
 --containerMax:600px;--containerPaddingX:16px;--sectionPaddingY:44px;--cardGap:12px;--heroMockupMax:clamp(240px,48vh,420px);
@@ -58,7 +58,7 @@ section{padding-block:var(--sectionPaddingY)}.orange{background:var(--bgAltOrang
 .topbar{position:sticky;top:0;z-index:1000;min-height:37px;background:var(--topbarBg);color:var(--topbarText);font-size:var(--topbar);font-weight:700;line-height:1.35;text-align:center;padding:9px 12px;text-transform:uppercase;letter-spacing:.02em}.topbar span{white-space:nowrap}
 .first-screen{display:flex;flex-direction:column;min-height:calc(100vh - 37px);min-height:calc(100svh - 37px);background:radial-gradient(ellipse at 50% 55%,#FFF1E3 0,transparent 72%),var(--bg)}
 .hero{flex:1;display:flex;align-items:center;padding:12px 0 16px;text-align:center}.hero .container{display:flex;flex-direction:column;align-items:center;gap:10px}
-.hero-sub{font-weight:600;font-size:var(--heroSub);line-height:1.3;color:var(--heading);margin:0;max-width:520px}
+.hero h1{text-wrap:balance;margin:0 0 8px}.hero h1 .green{white-space:nowrap}.hero-sub{font-weight:600;font-size:var(--heroSub);line-height:1.3;color:var(--heading);margin:0 0 4px;width:100%;max-width:100%}
 .hero-figure{position:relative;margin:0;width:min(100%,var(--heroMockupMax));max-width:100%}.hero-img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:var(--radiusXl)}
 .hero .small{margin:0;max-width:520px}.hero-price{margin:0;text-align:center;line-height:1.05}.hero-price-old{display:block;margin:0;color:var(--priceOld);font-size:15px;font-weight:700}.hero-price-now{display:block;margin:2px 0 0;font:800 clamp(54px,16vw,78px)/.95 var(--fontHeading);letter-spacing:-.05em;color:var(--priceNow)}.hero-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 12px;margin:0;max-width:520px;font-size:12.5px;line-height:1.35;color:var(--textSoft)}.cta{display:flex;align-items:center;justify-content:center;width:100%;max-width:520px;margin:24px auto 16px;min-height:56px;padding:14px 12px;text-align:center;background:var(--cta);color:var(--ctaText);font-size:var(--button);text-decoration:none;border-radius:14px;line-height:1.2;box-shadow:var(--shadowCta);text-transform:uppercase;animation:pulse 3s ease-in-out infinite}
 .hero .cta{margin:0 0 5px}.cta:hover{background:var(--ctaHover)}.cta:active{transform:translateY(3px)}:focus-visible{outline:3px solid var(--badgeText);outline-offset:5px}
@@ -83,7 +83,7 @@ section{padding-block:var(--sectionPaddingY)}.orange{background:var(--bgAltOrang
 @media(min-width:900px){#oferta .container{max-width:920px}.offer-grid{grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}.offer{display:flex;flex-direction:column}.offer-body{display:flex;flex-direction:column;flex:1}.offer .price-box{margin-top:auto}.offer .cta{margin-top:16px}.price-now{font-size:52px}.offer-completo .price-now{font-size:58px}}
 .recipe-carousel{display:flex;align-items:stretch;gap:12px;max-width:520px;margin:0 auto 16px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding:4px 4px 12px;scroll-padding-inline:4px;-webkit-overflow-scrolling:touch;scrollbar-width:auto;scrollbar-color:var(--heading) var(--bgAltOrange);touch-action:pan-x}
 .recipe-card{flex:0 0 calc(100% - 36px);width:calc(100% - 36px);min-width:0;scroll-snap-align:start;background:var(--surface);border:1px solid var(--cardBorderWarm);border-radius:var(--radiusLg);box-shadow:var(--shadowHard);overflow:hidden}
-.recipe-card img{width:100%;height:auto;aspect-ratio:416/312;object-fit:cover;border-radius:0}
+.recipe-card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:0}
 .recipe-card h3{margin:0;padding:12px 12px 14px;font-size:16px;text-align:center}
 .recipe-card:last-child{scroll-snap-align:end}
 .recipe-more{text-align:center;font-weight:700;margin:0 0 8px}
@@ -131,9 +131,9 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
 <div class="first-screen">
 <!-- BLOCO 02 -->
 <section class="hero" id="hero"><div class="container">
-<h1>Aprenda a fazer marmitas congeladas do jeito certo e venda de <span class="green">R$100 a R$300 por dia</span>, sem sair de casa</h1>
+<h1>+100 receitas de marmitas congeladas para vender <span class="green">até R$300 por dia</span>, sem sair de&nbsp;casa</h1>
+<p class="hero-sub">Mesmo que você tenha vergonha de oferecer<br>e nunca tenha vendido nada na&nbsp;vida.</p>
 <figure class="hero-figure"><img class="hero-img" src="./assets/img/hero-mockup.webp" srcset="./assets/img/hero-mockup-672.webp 672w, ./assets/img/hero-mockup.webp 1000w" sizes="(max-width: 600px) calc(100vw - 32px), 460px" alt="Mulher em uma cozinha clara segurando uma marmita de frango, arroz e brócolis, com o livro +100 marmitas congeladas e um celular ao lado" width="1000" height="1000" fetchpriority="high" decoding="sync"></figure>
-<p class="hero-sub">Mais de 100 receitas fáceis e lucrativas que fidelizam clientes</p>
 <p class="hero-price"><span class="hero-price-old">De <s>R$ 97,00</s> por apenas</span><strong class="hero-price-now">R$ 10</strong></p>
 <a class="cta" href="#oferta" data-scroll-oferta>QUERO O MANUAL MARMITA LUCRATIVA</a>
 <p class="hero-trust"><span>📲 Acesso imediato no WhatsApp</span><span>🔒 Compra 100% segura</span><span>✅ 15 dias de garantia</span></p>
@@ -170,14 +170,14 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
 <section class="orange" id="receitas"><div class="container">
 <h2>Veja algumas das receitas que você <span class="accent">vai aprender</span></h2>
 <div class="recipe-carousel" role="region" aria-label="Algumas receitas do guia. Deslize para o lado para ver as outras." tabindex="0">
-<article class="recipe-card"><img src="./assets/img/receita-escondidinho-mandioca.webp" width="416" height="312" loading="lazy" decoding="async" alt="Escondidinho de carne moída com mandioca gratinado"><h3>Escondidinho de Carne Moída com Mandioca</h3></article>
-<article class="recipe-card"><img src="./assets/img/receita-panqueca-carne.webp" width="416" height="312" loading="lazy" decoding="async" alt="Panquecas de carne moída ao molho"><h3>Panqueca de Carne Moída ao Molho</h3></article>
-<article class="recipe-card"><img src="./assets/img/receita-feijao-tropeiro.webp" width="416" height="312" loading="lazy" decoding="async" alt="Feijão tropeiro com arroz"><h3>Feijão Tropeiro com Arroz</h3></article>
-<article class="recipe-card"><img src="./assets/img/receita-fricasse-frango.webp" width="416" height="312" loading="lazy" decoding="async" alt="Fricassê de frango com arroz"><h3>Fricassê de Frango com Arroz</h3></article>
-<article class="recipe-card"><img src="./assets/img/receita-carne-panela-mandioca.webp" width="416" height="312" loading="lazy" decoding="async" alt="Carne de panela com mandioca"><h3>Carne de Panela com Mandioca</h3></article>
-<article class="recipe-card"><img src="./assets/img/receita-almondegas-pure.webp" width="416" height="312" loading="lazy" decoding="async" alt="Almôndegas de frango com purê"><h3>Almôndegas de Frango com Purê</h3></article>
-<article class="recipe-card"><img src="./assets/img/receita-macarrao-bolonhesa.webp" width="416" height="312" loading="lazy" decoding="async" alt="Macarrão à bolonhesa com abobrinha"><h3>Macarrão Bolonhesa com Abobrinha</h3></article>
-<article class="recipe-card"><img src="./assets/img/receita-frango-polenta.webp" width="416" height="312" loading="lazy" decoding="async" alt="Frango desfiado com polenta"><h3>Frango Desfiado com Polenta</h3></article>
+<article class="recipe-card"><img src="./assets/img/receita-escondidinho-mandioca-pote.webp" width="832" height="624" loading="lazy" decoding="async" alt="Escondidinho de carne moída com mandioca em pote plástico retangular"><h3>Escondidinho de Carne Moída com Mandioca</h3></article>
+<article class="recipe-card"><img src="./assets/img/receita-arroz-feijao-pernil-pote.webp" width="832" height="624" loading="lazy" decoding="async" alt="Arroz, feijão e pernil desfiado em pote plástico retangular"><h3>Arroz, Feijão e Pernil Desfiado</h3></article>
+<article class="recipe-card"><img src="./assets/img/receita-panqueca-carne-pote.webp" width="832" height="624" loading="lazy" decoding="async" alt="Panqueca de carne moída ao molho em pote plástico retangular"><h3>Panqueca de Carne Moída ao Molho</h3></article>
+<article class="recipe-card"><img src="./assets/img/receita-galinhada-pote.webp" width="832" height="624" loading="lazy" decoding="async" alt="Galinhada simples com cenoura em pote plástico retangular"><h3>Galinhada Simples com Cenoura</h3></article>
+<article class="recipe-card"><img src="./assets/img/receita-feijao-carioca-pote.webp" width="832" height="624" loading="lazy" decoding="async" alt="Feijão carioca com carne moída e arroz em pote plástico retangular"><h3>Feijão Carioca com Carne Moída e Arroz</h3></article>
+<article class="recipe-card"><img src="./assets/img/receita-carne-panela-mandioca-pote-v2.webp" width="832" height="624" loading="lazy" decoding="async" alt="Carne de panela com mandioca em pote plástico retangular"><h3>Carne de Panela com Mandioca</h3></article>
+<article class="recipe-card"><img src="./assets/img/receita-carne-moida-pure-abobora-pote.webp" width="832" height="624" loading="lazy" decoding="async" alt="Carne moída com purê de abóbora em pote plástico retangular"><h3>Carne Moída com Purê de Abóbora</h3></article>
+<article class="recipe-card"><img src="./assets/img/receita-almondegas-pure-mandioca-pote.webp" width="832" height="624" loading="lazy" decoding="async" alt="Almôndegas com purê de mandioca em pote plástico retangular"><h3>Almôndegas com Purê de Mandioca</h3></article>
 </div>
 <p class="recipe-more">+ de 90 outras receitas no guia</p>
 <a class="cta" href="#oferta" data-scroll-oferta>QUERO O MANUAL MARMITA LUCRATIVA</a>

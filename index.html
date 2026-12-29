@@ -58,11 +58,12 @@ section{padding-block:var(--sectionPaddingY)}.orange{background:var(--bgAltOrang
 .topbar{position:sticky;top:0;z-index:1000;min-height:37px;background:var(--topbarBg);color:var(--topbarText);font-size:var(--topbar);font-weight:700;line-height:1.35;text-align:center;padding:9px 12px;text-transform:uppercase;letter-spacing:.02em}.topbar span{white-space:nowrap}
 .first-screen{display:flex;flex-direction:column;min-height:calc(100vh - 37px);min-height:calc(100svh - 37px);background:radial-gradient(ellipse at 50% 55%,#FFF1E3 0,transparent 72%),var(--bg)}
 .hero{flex:1;display:flex;align-items:center;padding:12px 0 16px;text-align:center}.hero .container{display:flex;flex-direction:column;align-items:center;gap:10px}
-.hero-sub{font-weight:600;font-size:var(--heroSub);line-height:1.3;color:var(--heading);margin:0}
+.hero-sub{font-weight:600;font-size:var(--heroSub);line-height:1.3;color:var(--heading);margin:0;max-width:520px}
 .hero-figure{position:relative;margin:0;width:min(100%,var(--heroMockupMax));max-width:100%}.hero-img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:var(--radiusXl)}
-.hero .small{margin:0;max-width:520px}.cta{display:flex;align-items:center;justify-content:center;width:100%;max-width:520px;margin:24px auto 16px;min-height:56px;padding:14px 12px;text-align:center;background:var(--cta);color:var(--ctaText);font-size:var(--button);text-decoration:none;border-radius:14px;line-height:1.2;box-shadow:var(--shadowCta);text-transform:uppercase;animation:pulse 3s ease-in-out infinite}
+.hero .small{margin:0;max-width:520px}.hero-price{margin:0;text-align:center;line-height:1.05}.hero-price-old{display:block;margin:0;color:var(--priceOld);font-size:15px;font-weight:700}.hero-price-now{display:block;margin:2px 0 0;font:800 clamp(54px,16vw,78px)/.95 var(--fontHeading);letter-spacing:-.05em;color:var(--priceNow)}.hero-trust{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 12px;margin:0;max-width:520px;font-size:12.5px;line-height:1.35;color:var(--textSoft)}.cta{display:flex;align-items:center;justify-content:center;width:100%;max-width:520px;margin:24px auto 16px;min-height:56px;padding:14px 12px;text-align:center;background:var(--cta);color:var(--ctaText);font-size:var(--button);text-decoration:none;border-radius:14px;line-height:1.2;box-shadow:var(--shadowCta);text-transform:uppercase;animation:pulse 3s ease-in-out infinite}
 .hero .cta{margin:0 0 5px}.cta:hover{background:var(--ctaHover)}.cta:active{transform:translateY(3px)}:focus-visible{outline:3px solid var(--badgeText);outline-offset:5px}
 @keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.01)}}
+@media(max-width:649px){.hero{padding:8px 0 10px}.hero .container{gap:7px}.hero-figure{width:min(100%,min(32svh,248px))}}
 @media(max-height:660px){.hero{padding-block:8px 12px}.hero .container{gap:8px}.hero h1{font-size:clamp(22px,5.9vw,27px)}.hero-figure{width:min(100%,38vh);width:min(100%,38svh)}}
 @media(max-width:410px){.cta{background:linear-gradient(180deg,var(--ctaHover),var(--ctaHover));border:2px solid var(--cta)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -76,8 +77,10 @@ section{padding-block:var(--sectionPaddingY)}.orange{background:var(--bgAltOrang
 .recover{background:var(--darkSectionBg);color:white;border-radius:var(--radiusLg);padding:24px 20px;text-align:center;margin:24px 0 36px;box-shadow:var(--shadowCard)}.recover h3{font-size:21px;color:var(--darkSectionAccent)}
 .proof-grid{display:flex;align-items:flex-start;gap:12px;max-width:520px;margin-inline:auto;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;padding:4px 4px 12px;scroll-padding-inline:4px;scrollbar-width:auto;scrollbar-color:var(--heading) var(--bgAltGreen)}.proof-grid img{display:block;flex:0 0 calc(100% - 36px);width:calc(100% - 36px);min-width:0;height:auto;object-fit:contain;scroll-snap-align:start;border-radius:var(--radiusMd);border:1px solid var(--cardBorder);box-shadow:var(--shadowCard)}.proof-grid img:last-child{scroll-snap-align:end}
 .value-list{display:grid;gap:16px}.value-list li{display:flex;gap:10px;align-items:center;padding:12px}.value-list img{width:64px;flex:0 0 64px;border-radius:var(--radiusSm)}.value-list .mark{flex:0 0 18px}.subheading{margin-top:38px}.timeline{display:grid;gap:22px;position:relative}.timeline::before{content:"";position:absolute;left:23px;top:24px;bottom:24px;background:var(--stepLine);width:3px}.step{position:relative;display:flex;gap:16px;align-items:flex-start}
-#oferta{scroll-margin-top:48px}.offer{background:white;color:var(--text);border:3px solid var(--offerCardBorder);border-radius:var(--radiusXl);box-shadow:0 10px 30px #022c22aa;overflow:hidden;text-align:center}.offer-title{font:800 22px/1.3 var(--fontHeading);padding:17px 12px;margin:0;background:var(--darkSectionBgAlt);color:white}.offer-body{padding:18px 16px}.offer .list{text-align:left;gap:10px}.offer .cta{margin:22px auto 16px}
-.price-box{margin:24px 0 0;padding:18px 8px;background:var(--priceBoxBg);border:2px solid var(--priceBoxBorder);border-radius:var(--radiusMd)}.price-old{color:var(--priceOld);font-size:var(--priceOldSize);font-weight:700}.price-now{display:block;font-size:var(--priceNowSize);line-height:1.12;letter-spacing:-.05em;color:var(--priceNow);margin:2px 0 10px}.savings{display:inline-block;border-radius:var(--radiusPill);background:var(--savingsBadgeBg);color:var(--savingsBadgeText);font-size:14px;font-weight:700;padding:7px 12px}
+#oferta{scroll-margin-top:48px}.offer-grid{display:grid;gap:16px}.offer{position:relative;background:white;color:var(--text);border:2px solid #FDBA74;border-radius:var(--radiusXl);box-shadow:0 10px 30px #022c22aa;overflow:hidden;text-align:center}.offer-completo{border:4px solid var(--offerCardBorder);box-shadow:0 12px 34px #022c22cc,0 0 0 3px #FDBA74}.offer-badge{display:inline-block;margin:12px 12px 0;padding:6px 12px;border-radius:var(--radiusPill);background:var(--savingsBadgeBg);color:var(--savingsBadgeText);font:800 12px/1.2 var(--fontHeading);letter-spacing:.04em}.offer-title{font:800 22px/1.3 var(--fontHeading);padding:17px 12px;margin:0;background:var(--darkSectionBgAlt);color:white}.offer-completo .offer-title{background:var(--headingAccentOrange);padding-top:14px}.offer-body{padding:18px 16px}.offer .list{text-align:left;gap:10px}.offer .list li.off{color:#78716C}.offer .list li.off .mark{color:#A8A29E}.offer .cta{margin:18px auto 12px}.offer-completo .cta{min-height:64px;font-size:clamp(17px,4.8vw,20px);margin-top:20px}
+.price-box{margin:18px 0 0;padding:14px 8px;background:var(--priceBoxBg);border:2px solid var(--priceBoxBorder);border-radius:var(--radiusMd)}.offer-completo .price-box{border-width:3px}.price-old{color:var(--priceOld);font-size:var(--priceOldSize);font-weight:700}.price-now{display:block;font-size:clamp(40px,12vw,56px);line-height:1.12;letter-spacing:-.05em;color:var(--priceNow);margin:2px 0 8px}.offer-completo .price-now{font-size:clamp(46px,13vw,60px)}.price-note{margin:0;font-size:14px;font-weight:700;color:var(--textSoft)}.savings{display:inline-block;border-radius:var(--radiusPill);background:var(--savingsBadgeBg);color:var(--savingsBadgeText);font-size:14px;font-weight:700;padding:7px 12px;white-space:nowrap}.offer .mockup{margin:0 auto 14px;max-width:320px}.offer-pay{margin:16px 0 0;color:#FFFFFF;text-align:center}
+@media(max-width:899px){#oferta{padding-block:22px}#oferta h2{margin-bottom:12px;font-size:22px}#oferta h2::after{margin-top:8px}.offer-grid{gap:10px}.offer-title{padding:12px}.offer-body{padding:12px}.offer .list{gap:6px}.offer .mockup{max-width:150px;margin-bottom:8px}.price-box{margin-top:10px;padding:10px 8px}.price-now{font-size:38px}.offer-completo .price-now{font-size:44px}.offer .cta{margin:12px auto 6px;min-height:52px}.offer-completo .cta{min-height:58px;margin-top:12px}.savings{font-size:13px;padding:6px 10px}.offer-badge{margin-top:8px}}
+@media(min-width:900px){#oferta .container{max-width:920px}.offer-grid{grid-template-columns:1fr 1fr;gap:18px;align-items:stretch}.offer{display:flex;flex-direction:column}.offer-body{display:flex;flex-direction:column;flex:1}.offer .cta{margin-top:auto}.price-now{font-size:52px}.offer-completo .price-now{font-size:58px}}
 .summary-list{display:grid;gap:10px;text-align:left}.summary-list li{position:relative;padding:0 2px 0 20px}.summary-list li::before{content:"•";position:absolute;left:2px;top:0;color:var(--headingAccentOrange);font-weight:800}.guarantee{text-align:center}.seal{display:block;width:142px;height:142px;margin:0 auto 20px;filter:drop-shadow(0 4px 8px #9a670b30)}
 .faq{display:grid;gap:14px}.faq details{border-color:var(--cardBorder);box-shadow:var(--shadowCard);border-radius:var(--radiusMd);overflow:hidden}.faq summary{cursor:pointer;display:flex;justify-content:space-between;gap:15px;align-items:center;min-height:48px;padding:15px 16px;font-weight:700;list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";display:grid;place-items:center;min-width:34px;height:34px;border-radius:50%;background:var(--faqIconBg);color:var(--faqIconText);font:800 24px/1 var(--fontHeading)}.faq details[open] summary::after{content:"×"}.faq details[open] summary{color:var(--heading)}.faq details p{padding:0 16px 18px;margin:0}
 footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding:26px 0;text-align:center}footer p{margin:0 0 10px}
@@ -94,10 +97,11 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
 <!-- BLOCO 02 -->
 <section class="hero" id="hero"><div class="container">
 <h1>Aprenda a fazer marmitas congeladas do jeito certo e venda de <span class="green">R$100 a R$300 por dia</span>, sem sair de casa</h1>
-<p class="hero-sub">Mais de 100 receitas fáceis e lucrativas que fidelizam clientes</p>
 <figure class="hero-figure"><img class="hero-img" src="./assets/img/hero-mockup.webp" srcset="./assets/img/hero-mockup-672.webp 672w, ./assets/img/hero-mockup.webp 1000w" sizes="(max-width: 600px) calc(100vw - 32px), 460px" alt="Mulher em uma cozinha clara segurando uma marmita de frango, arroz e brócolis, com o livro +100 marmitas congeladas e um celular ao lado" width="1000" height="1000" fetchpriority="high" decoding="sync"></figure>
+<p class="hero-sub">Mais de 100 receitas fáceis e lucrativas que fidelizam clientes</p>
+<p class="hero-price"><span class="hero-price-old">De <s>R$ 97,00</s> por apenas</span><strong class="hero-price-now">R$ 10</strong></p>
 <a class="cta" href="#oferta" data-scroll-oferta>QUERO O MANUAL MARMITA LUCRATIVA</a>
-<p class="small">Acesso imediato no WhatsApp e e-mail · Pronto para baixar e imprimir · 15 dias de garantia</p>
+<p class="hero-trust"><span>📲 Acesso imediato no WhatsApp</span><span>🔒 Compra 100% segura</span><span>✅ 15 dias de garantia</span></p>
 </div></section>
 </div>
 <!-- BLOCO 03 -->
@@ -133,7 +137,7 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
 <div class="card calc"><div class="calc-row">Custo para fazer 1 marmita: <strong>cerca de R$ 8</strong></div><div class="calc-row">Preço de venda: <strong>R$ 25 a R$ 29</strong></div><div class="calc-row">Lucro por marmita: <strong>cerca de R$ 17 a R$ 21</strong></div></div>
 <p class="profit-total">Vendendo 10 marmitas, são cerca de <strong>R$ 200 de lucro.</strong></p>
 <p class="small center">Valores de exemplo. O custo e o preço mudam conforme a sua cidade, e o guia Quanto Cobrar mostra como fazer essa conta com os preços do seu mercado.</p>
-<div class="recover"><h3>Recupere o investimento já na primeira venda</h3><p>Uma única marmita vendida por <strong class="yellow">R$ 25 a R$ 29</strong> já vale mais do que os <strong class="yellow">R$ 19,90</strong> do manual.</p></div>
+<div class="recover"><h3>Recupere o investimento já na primeira venda</h3><p>Uma única marmita vendida por <strong class="yellow">R$ 25 a R$ 29</strong> já vale mais do que o preço de qualquer um dos planos.</p></div>
 <div id="prova-social">
 <h2>O que dizem <span class="accent">as clientes</span></h2>
 <div class="proof-grid" role="region" aria-label="Depoimentos das clientes. Deslize horizontalmente ou use as setas do teclado." tabindex="0">
@@ -158,6 +162,7 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
 <!-- BLOCO 07 -->
 <section class="orange"><div class="container">
 <h2>Tudo o que você <span class="accent">recebe hoje</span></h2>
+<p class="intro">No Plano Básico você recebe o Guia 1 e o Guia 2. No Plano Completo você recebe os 4 guias.</p>
 <ul class="value-list">
 <li><img src="./assets/img/guia-1.webp" width="192" height="192" loading="lazy" decoding="async" alt="Capa oficial do guia Mais de 100 marmitas congeladas"><span class="mark" aria-hidden="true">✔</span><span><strong>Guia 1 — Marmitas Congeladas:</strong> mais de 100 receitas para congelar e vender.</span></li>
 <li><img src="./assets/img/guia-2.webp" width="192" height="192" loading="lazy" decoding="async" alt="Capa oficial do guia Congelar do Jeito Certo"><span class="mark" aria-hidden="true">✔</span><span><strong>Guia 2 — Congelar do Jeito Certo:</strong> o passo a passo para a marmita não ficar aguada e chegar gostosa ao cliente.</span></li>
@@ -169,16 +174,29 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
 <h2 class="subheading">Como funciona o acesso <span class="accent">em 4 passos</span></h2>
 <ol class="timeline">
 <li class="step"><span class="number" aria-hidden="true">1</span><div><h3>Faça seu pedido</h3><p>Clique no botão e pague com Pix ou cartão.</p></div></li>
-<li class="step"><span class="number" aria-hidden="true">2</span><div><h3>Receba na hora</h3><p>Os 4 guias chegam no seu WhatsApp e no seu e-mail.</p></div></li>
+<li class="step"><span class="number" aria-hidden="true">2</span><div><h3>Receba na hora</h3><p>Os guias do plano escolhido chegam no seu WhatsApp e no seu e-mail. No Plano Básico são o Guia 1 e o Guia 2. No Plano Completo são os 4 guias.</p></div></li>
 <li class="step"><span class="number" aria-hidden="true">3</span><div><h3>Abra no celular</h3><p>Os guias são em PDF e abrem direto no celular, sem baixar aplicativo.</p></div></li>
-<li class="step"><span class="number" aria-hidden="true">4</span><div><h3>Comece pelo Guia 1</h3><p>Siga a ordem dos 4 guias e prepare sua primeira pré-venda.</p></div></li>
+<li class="step"><span class="number" aria-hidden="true">4</span><div><h3>Comece pelo Guia 1</h3><p>Comece pelo Guia 1. Se você escolheu o Plano Completo, siga a ordem dos 4 guias e prepare sua primeira pré-venda.</p></div></li>
 </ol>
 <a class="cta" href="#oferta" data-scroll-oferta>QUERO O MANUAL MARMITA LUCRATIVA</a>
 </div></section>
 <!-- BLOCO 08 -->
 <section id="oferta" class="dark"><div class="container">
 <h2>Comece hoje por menos do que o <span class="yellow">lucro de uma marmita</span></h2>
-<article class="offer"><h3 class="offer-title">Manual Marmita Lucrativa</h3><div class="offer-body">
+<div class="offer-grid">
+<article class="offer offer-basico"><h3 class="offer-title">Plano Básico</h3><div class="offer-body">
+<ul class="list">
+<li><span class="mark" aria-hidden="true">✔</span><span>Guia 1 — Marmitas Congeladas (+100 receitas)</span></li>
+<li><span class="mark" aria-hidden="true">✔</span><span>Guia 2 — Congelar do Jeito Certo</span></li>
+<li class="off"><span class="mark" aria-hidden="true">–</span><span>Guia 3 — Quanto Cobrar</span></li>
+<li class="off"><span class="mark" aria-hidden="true">–</span><span>Guia 4 — Os Primeiros 10 Clientes em 7 dias</span></li>
+<li><span class="mark" aria-hidden="true">✔</span><span>Acesso imediato no WhatsApp e e-mail</span></li>
+<li><span class="mark" aria-hidden="true">✔</span><span>15 dias de garantia</span></li>
+</ul>
+<div class="price-box"><div class="price-old">De <s>R$ 97,00</s></div><div>Por apenas <strong class="price-now">R$ 10,00</strong></div><p class="price-note">Pagamento único</p></div>
+<a class="cta" id="btn-checkout-basico" href="https://pay.wiapy.com/2mjdkKg1g0f" data-checkout data-value="10.00" data-content-name="Plano Básico">QUERO O PLANO BÁSICO</a>
+</div></article>
+<article class="offer offer-completo"><span class="offer-badge">MAIS COMPLETO</span><h3 class="offer-title">Plano Completo</h3><div class="offer-body">
 <img class="mockup" src="./assets/img/mockup-4-guias.webp" width="768" height="576" loading="lazy" decoding="async" alt="Mockup oficial dos quatro guias do Manual Marmita Lucrativa">
 <ul class="list">
 <li><span class="mark" aria-hidden="true">✔</span><span>Guia 1 — Marmitas Congeladas (+100 receitas)</span></li>
@@ -189,9 +207,10 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
 <li><span class="mark" aria-hidden="true">✔</span><span>15 dias de garantia</span></li>
 </ul>
 <div class="price-box"><div class="price-old">De <s>R$ 97,00</s></div><div>Por apenas <strong class="price-now">R$ 19,90</strong></div><div class="savings">Pagamento único · Você economiza R$ 77,10</div></div>
-<a class="cta" id="btn-checkout" href="https://pay.wiapy.com/PufumXtbEmr" data-checkout>QUERO O MANUAL MARMITA LUCRATIVA</a>
-<p class="small">🔒 Pagamento 100% seguro · 📲 Acesso imediato no WhatsApp e e-mail · 💳 Pagamento único</p>
+<a class="cta" id="btn-checkout-completo" href="https://pay.wiapy.com/PufumXtbEmr" data-checkout data-value="19.90" data-content-name="Plano Completo">QUERO O MANUAL COMPLETO</a>
 </div></article>
+</div>
+<p class="small offer-pay">🔒 Pagamento 100% seguro · 📲 Acesso imediato no WhatsApp e e-mail · 💳 Pagamento único</p>
 </div></section>
 <!-- BLOCO 08A — ESPECIALISTA -->
 <section id="especialista" class="expert center"><div class="container">
@@ -202,18 +221,18 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
 <section class="lemon"><div class="container">
 <div class="card center"><h2>Não leu tudo? <span class="accent">Resumindo:</span></h2><ul class="summary-list">
 <li>O Manual Marmita Lucrativa ensina a fazer marmitas congeladas para vender e ter uma renda extra em casa.</li>
-<li>São 4 guias: o que cozinhar, como congelar, quanto cobrar e como conseguir os primeiros clientes.</li>
+<li>O Plano Básico traz o Guia 1 e o Guia 2. O Plano Completo traz os 4 guias: o que cozinhar, como congelar, quanto cobrar e como conseguir os primeiros clientes.</li>
 <li>Você recebe tudo na hora, no WhatsApp e no e-mail.</li>
-<li>Pagamento único de R$ 19,90.</li>
-<li>Você tem 15 dias de garantia.</li>
+<li>Pagamento único: R$ 10,00 no Plano Básico ou R$ 19,90 no Plano Completo.</li>
+<li>Os dois planos têm 15 dias de garantia.</li>
 </ul></div>
 </div></section>
 <!-- BLOCO 10 -->
 <section class="warm guarantee"><div class="container">
 <svg class="seal" viewBox="0 0 160 160" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><radialGradient id="gold"><stop stop-color="#FFF7D6"/><stop offset=".72" stop-color="#FACC15"/><stop offset="1" stop-color="#D97706"/></radialGradient></defs><path d="M55 104 32 156 62 145 76 157 91 109M105 104 128 156 98 145 84 157 69 109" fill="#D97706"/><circle cx="80" cy="72" r="66" fill="url(#gold)" stroke="#9A5806" stroke-width="3"/><circle cx="80" cy="72" r="57" fill="none" stroke="#9A5806" stroke-width="2" stroke-dasharray="3 3"/><circle cx="80" cy="72" r="50" fill="#FFF7D6" stroke="#D97706" stroke-width="2"/><text x="80" y="77" font-size="50" font-weight="800" font-family="Poppins,system-ui" fill="#422006" text-anchor="middle">15</text><text x="80" y="98" font-size="18" font-weight="800" font-family="Poppins,system-ui" fill="#422006" text-anchor="middle">DIAS</text></svg>
 <h2><span class="accent">15 dias</span> de garantia</h2>
-<p>Receba os 4 guias e leia tudo com calma.</p>
-<p>Se em até 15 dias você achar que o manual não é para você, é só pedir o reembolso.</p>
+<p>Receba os guias do seu plano e leia tudo com calma.</p>
+<p>Se em até 15 dias você achar que o plano não é para você, é só pedir o reembolso.</p>
 <p>Devolvemos 100% do valor pago, sem perguntas e sem burocracia.</p>
 </div></section>
 <!-- BLOCO 11 -->
@@ -225,7 +244,7 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
 <details><summary>3. E se eu fizer as marmitas e ninguém comprar?</summary><p>O guia ensina a vender primeiro e cozinhar depois: você anuncia, recebe o Pix e só prepara o que já foi pago.</p></details>
 <details><summary>4. Preciso entender de internet ou ter computador?</summary><p>Não. Os guias são em PDF, chegam no seu WhatsApp e abrem direto no celular.</p></details>
 <details><summary>5. E se a marmita ficar aguada depois de congelada?</summary><p>O guia Congelar do Jeito Certo mostra por que isso acontece e como evitar, para a comida chegar gostosa ao cliente.</p></details>
-<details><summary>6. Como e quando eu recebo o manual?</summary><p>Na hora. Assim que o pagamento é aprovado, os 4 guias chegam no seu WhatsApp e no seu e-mail.</p></details>
+<details><summary>6. Como e quando eu recebo o manual?</summary><p>Na hora. Assim que o pagamento é aprovado, os guias do plano escolhido chegam no seu WhatsApp e no seu e-mail. No Plano Básico são o Guia 1 e o Guia 2. No Plano Completo são os 4 guias.</p></details>
 <details><summary>7. E se eu não gostar?</summary><p>Você tem 15 dias de garantia. Se não servir para você, devolvemos 100% do valor pago.</p></details>
 </div>
 <a class="cta" href="#oferta" data-scroll-oferta>QUERO O MANUAL MARMITA LUCRATIVA</a>
@@ -235,7 +254,7 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
 <img class="mockup" src="./assets/img/mockup-4-guias.webp" width="768" height="576" loading="lazy" decoding="async" alt="Mockup oficial dos quatro guias do Manual Marmita Lucrativa">
 <h2>Que tal dar o <span class="accent">primeiro passo hoje?</span></h2>
 <p>Todo mundo precisa comer todo dia, e cada vez mais gente chega em casa sem tempo de cozinhar. Você pode transformar isso em uma renda extra, feita na sua própria cozinha.</p>
-<p>Você recebe os 4 guias do Manual Marmita Lucrativa, na ordem certa, por um pagamento único de R$ 19,90 e com 15 dias de garantia. Toque no botão abaixo e comece hoje.</p>
+<p>Você escolhe o Plano Básico, com o Guia 1 e o Guia 2 por R$ 10,00, ou o Plano Completo, com os 4 guias por R$ 19,90. Os dois são pagamento único e têm 15 dias de garantia. Toque no botão abaixo e comece hoje.</p>
 <a class="cta" href="#oferta" data-scroll-oferta>QUERO O MANUAL MARMITA LUCRATIVA</a>
 <p class="small">🔒 Pagamento 100% seguro · 📲 Acesso imediato no WhatsApp e e-mail · ✅ 15 dias de garantia</p>
 </div></section>
@@ -245,13 +264,14 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
 (function(){
   function atualizarData(){var d=new Date(),p=function(n){return(n<10?'0':'')+n};var e=document.getElementById('hoje');if(e)e.textContent=p(d.getDate())+'/'+p(d.getMonth()+1)+'/'+d.getFullYear()}
   atualizarData();setInterval(atualizarData,60000);document.addEventListener('visibilitychange',function(){if(!document.hidden)atualizarData()});
-  var checkout=document.getElementById('btn-checkout');
-  if(checkout){
+  document.querySelectorAll('[data-checkout]').forEach(function(checkout){
     var destino=new URL(checkout.href),entrada=new URLSearchParams(location.search),chaves=new Set(destino.searchParams.keys());
     entrada.forEach(function(valor,chave){if(!chaves.has(chave))destino.searchParams.append(chave,valor)});
     checkout.href=destino.href;
-    checkout.addEventListener('click',function(){if(typeof fbq==='function')fbq('track','InitiateCheckout',{value:19.90,currency:'BRL',content_name:'Manual Marmita Lucrativa'})});
-  }
+    checkout.addEventListener('click',function(){
+      if(typeof fbq==='function')fbq('track','InitiateCheckout',{value:parseFloat(checkout.getAttribute('data-value')),currency:'BRL',content_name:checkout.getAttribute('data-content-name')});
+    });
+  });
   var alvo=document.getElementById('oferta'),animacao=0;
   function easeInOutCubic(t){return t<0.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2}
   function rolarAte(el,duracao){

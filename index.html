@@ -93,22 +93,28 @@ section{padding-block:var(--sectionPaddingY)}.orange{background:var(--bgAltOrang
 .receive-card{padding:16px;border:1px solid var(--cardBorderWarm);background:var(--surface);border-radius:var(--radiusLg);box-shadow:var(--shadowHard)}
 .receive-card h3{margin-bottom:6px}
 .receive-card p{margin:0}
-.bonus-grid{display:grid;gap:16px}
-.bonus-card{display:grid;grid-template-columns:92px 1fr;gap:12px;align-items:start;padding:14px;border:1px solid var(--cardBorderWarm);background:var(--surface);border-radius:var(--radiusLg);box-shadow:var(--shadowHard)}
-.bonus-card img{width:92px;height:130px;object-fit:cover;border-radius:var(--radiusSm)}
-.bonus-label{display:inline-block;margin:0 0 6px;padding:4px 8px;border-radius:var(--radiusPill);background:var(--badgeBg);color:var(--badgeText);font:800 12px/1.2 var(--fontHeading)}
-.bonus-card h3{margin:0 0 6px;font-size:16px}
-.bonus-card p{margin:0 0 8px}
-.bonus-price{margin:0;font-weight:700}
-.bonus-price s{color:var(--priceOld)}
-.bonus-free{color:var(--priceNow);font-weight:800}
-.bonus-total{margin:18px 0 0;padding:16px;text-align:center;background:var(--priceBoxBg);border:2px solid var(--priceBoxBorder);border-radius:var(--radiusMd);font-weight:700}
-.bonus-total s{color:var(--priceOld)}
+#bonus .container{max-width:600px}
+.bonus-pill{display:inline-block;margin:0 auto 12px;padding:6px 12px;border-radius:var(--radiusPill);background:var(--headingAccentOrange);color:#fff;font:800 12px/1.2 var(--fontHeading);letter-spacing:.04em}
+.bonus-heading{margin:0 0 18px;text-align:center;font-family:var(--fontHeading);font-weight:800;line-height:1.15;letter-spacing:-.02em}
+.bonus-heading span{display:block}
+.bonus-heading .bonus-heading-main{color:var(--heading);font-size:clamp(22px,6vw,30px)}
+.bonus-heading .bonus-heading-sub{color:var(--headingAccentOrange);font-size:clamp(20px,5.4vw,26px);margin-top:4px}.bonus-heading::after{display:none}
+.bonus-grid{display:grid;gap:12px;max-width:560px;margin-inline:auto}
+.bonus-card{position:relative;display:grid;grid-template-columns:72px 1fr;gap:12px;align-items:center;padding:14px 12px 12px;border:1px solid var(--cardBorder);background:var(--surface);border-radius:var(--radiusLg);box-shadow:var(--shadowCard)}
+.bonus-card img{width:72px;height:102px;object-fit:cover;border-radius:var(--radiusSm)}
+.bonus-label{position:absolute;top:-8px;left:10px;display:inline-block;padding:3px 8px;border-radius:var(--radiusPill);background:var(--headingAccentOrange);color:#fff;font:800 11px/1.2 var(--fontHeading);letter-spacing:.03em}
+.bonus-card h3{margin:0 0 4px;font-size:16px;color:var(--heading)}
+.bonus-card p{margin:0 0 6px;font-size:14px;line-height:1.35;color:var(--textSoft)}
+.bonus-price{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-weight:700}
+.bonus-price s{color:#A8A29E;font-weight:700}
+.bonus-free{display:inline-block;padding:4px 8px;border-radius:var(--radiusPill);background:#DCFCE7;color:var(--priceNow);font-size:12px;font-weight:800}
+.bonus-total{margin:18px auto 0;max-width:560px;padding:14px 12px;text-align:center;background:var(--darkSectionBg);color:#fff;border-radius:var(--radiusMd);font-weight:800;line-height:1.35}
+.bonus-total s{color:#FECACA}
 .offer-bonus{margin:14px 0 0;padding:12px;text-align:left;background:#FFF7D6;border:2px solid #FACC15;border-radius:var(--radiusMd)}
 .offer-bonus h4{margin:0 0 8px;font:800 15px/1.3 var(--fontHeading);color:var(--heading);text-align:center}
 .offer-bonus ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .offer-bonus li{font-size:14px;line-height:1.35}
-@media(min-width:650px){.receive-grid{grid-template-columns:1fr 1fr}.bonus-grid{grid-template-columns:1fr 1fr}.bonus-card{grid-template-columns:1fr;justify-items:center;text-align:center}.bonus-card img{width:140px;height:198px}}
+@media(min-width:650px){.receive-grid{grid-template-columns:1fr 1fr}.bonus-card{grid-template-columns:84px 1fr;padding:16px 16px 14px}.bonus-card img{width:84px;height:119px}}
 .summary-list{display:grid;gap:10px;text-align:left}.summary-list li{position:relative;padding:0 2px 0 20px}.summary-list li::before{content:"•";position:absolute;left:2px;top:0;color:var(--headingAccentOrange);font-weight:800}.guarantee{text-align:center}.seal{display:block;width:142px;height:142px;margin:0 auto 20px;filter:drop-shadow(0 4px 8px #9a670b30)}
 .faq{display:grid;gap:14px}.faq details{border-color:var(--cardBorder);box-shadow:var(--shadowCard);border-radius:var(--radiusMd);overflow:hidden}.faq summary{cursor:pointer;display:flex;justify-content:space-between;gap:15px;align-items:center;min-height:48px;padding:15px 16px;font-weight:700;list-style:none}.faq summary::-webkit-details-marker{display:none}.faq summary::after{content:"+";display:grid;place-items:center;min-width:34px;height:34px;border-radius:50%;background:var(--faqIconBg);color:var(--faqIconText);font:800 24px/1 var(--fontHeading)}.faq details[open] summary::after{content:"×"}.faq details[open] summary{color:var(--heading)}.faq details p{padding:0 16px 18px;margin:0}
 footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding:26px 0;text-align:center}footer p{margin:0 0 10px}
@@ -226,7 +232,7 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
 <li><img src="./assets/img/guia-4.webp" width="192" height="192" loading="lazy" decoding="async" alt="Capa oficial do guia Os Primeiros 10 Clientes em 7 Dias"><span class="mark" aria-hidden="true">✔</span><span><strong>Guia 4 — Os Primeiros 10 Clientes em 7 dias:</strong> Descubra como sair do zero e conseguir seus primeiros 10 clientes, mesmo que nunca tenha vendido na vida</span></li>
 <li><span class="mark" aria-hidden="true">✔</span><span>Acesso imediato no seu WhatsApp e no seu e-mail.</span></li>
 <li><span class="mark" aria-hidden="true">✔</span><span>15 dias de garantia.</span></li>
-<li><span class="mark" aria-hidden="true">✔</span><span><strong>Só no Plano Completo:</strong> 4 bônus exclusivos, além dos 4 guias.</span></li>
+<li><span class="mark" aria-hidden="true">✔</span><span><strong>No Plano Completo:</strong> 4 bônus exclusivos, além dos 4 guias.</span></li>
 </ul>
 <h2 class="subheading">Como você vai <span class="accent">receber</span></h2>
 <div class="receive-grid">
@@ -241,16 +247,16 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
   Valores dos bônus: o dono ainda precisa confirmar. Para editar, altere os preços abaixo e o total.
   Bônus 1 R$ 29,90 · Bônus 2 R$ 24,90 · Bônus 3 R$ 24,90 · Bônus 4 R$ 29,90 · Total R$ 109,60
 -->
-<section class="lemon" id="bonus"><div class="container">
-<h2>🎁 No Plano Completo você ainda ganha <span class="accent">4 bônus</span></h2>
-<p class="intro">Os bônus entram só no Plano Completo. No Plano Básico eles não estão incluídos.</p>
+<section class="lemon center" id="bonus"><div class="container">
+<p class="bonus-pill">🎁 PRESENTE ESPECIAL</p>
+<h2 class="bonus-heading"><span class="bonus-heading-main">COMPRE AGORA E RECEBA</span><span class="bonus-heading-sub">+ 4 bônus exclusivos:</span></h2>
 <div class="bonus-grid">
-<article class="bonus-card"><img src="./assets/img/bonus-fit.webp" width="400" height="566" loading="lazy" decoding="async" alt="Capa do bônus Marmitas Fit Low Carb e Alta Proteína"><div><p class="bonus-label">BÔNUS 1</p><h3>Marmitas Fit Low Carb e Alta Proteína</h3><p>40 receitas para o público fitness e como vender para academias.</p><p class="bonus-price"><s>R$ 29,90</s> <span class="bonus-free">✓ Grátis hoje</span></p></div></article>
-<article class="bonus-card"><img src="./assets/img/bonus-saladas.webp" width="400" height="566" loading="lazy" decoding="async" alt="Capa do bônus Saladas de Pote Gourmet para Vender"><div><p class="bonus-label">BÔNUS 2</p><h3>Saladas de Pote Gourmet para Vender</h3><p>60 receitas para ampliar o cardápio.</p><p class="bonus-price"><s>R$ 24,90</s> <span class="bonus-free">✓ Grátis hoje</span></p></div></article>
-<article class="bonus-card"><img src="./assets/img/bonus-perfil.webp" width="400" height="566" loading="lazy" decoding="async" alt="Capa do bônus Perfil que Vende Todos os Dias"><div><p class="bonus-label">BÔNUS 3</p><h3>Perfil que Vende Todos os Dias</h3><p>O passo a passo do Instagram para vender marmitas.</p><p class="bonus-price"><s>R$ 24,90</s> <span class="bonus-free">✓ Grátis hoje</span></p></div></article>
-<article class="bonus-card"><img src="./assets/img/bonus-7k.webp" width="400" height="566" loading="lazy" decoding="async" alt="Capa do bônus Estratégias para Chegar aos R$ 7.000 por Mês"><div><p class="bonus-label">BÔNUS 4</p><h3>Estratégias para Chegar aos R$ 7.000 por Mês</h3><p>Como transformar pedidos avulsos em clientes fixos, com assinaturas, empresas e parcerias.</p><p class="bonus-price"><s>R$ 29,90</s> <span class="bonus-free">✓ Grátis hoje</span></p></div></article>
+<article class="bonus-card"><span class="bonus-label">BÔNUS 1</span><img src="./assets/img/bonus-fit.webp" width="400" height="566" loading="lazy" decoding="async" alt="Capa do bônus Marmitas Fitness para Vender em Academias"><div><h3>Marmitas Fitness para Vender em Academias</h3><p>40 receitas low carb e com alta proteína.</p><p class="bonus-price"><s>R$ 29,90</s> <span class="bonus-free">✓ GRÁTIS HOJE</span></p></div></article>
+<article class="bonus-card"><span class="bonus-label">BÔNUS 2</span><img src="./assets/img/bonus-saladas.webp" width="400" height="566" loading="lazy" decoding="async" alt="Capa do bônus Saladas de Pote Gourmet para Vender"><div><h3>Saladas de Pote Gourmet para Vender</h3><p>60 receitas para ampliar o seu cardápio.</p><p class="bonus-price"><s>R$ 24,90</s> <span class="bonus-free">✓ GRÁTIS HOJE</span></p></div></article>
+<article class="bonus-card"><span class="bonus-label">BÔNUS 3</span><img src="./assets/img/bonus-perfil.webp" width="400" height="566" loading="lazy" decoding="async" alt="Capa do bônus Perfil que Vende Todos os Dias"><div><h3>Perfil que Vende Todos os Dias</h3><p>O passo a passo do Instagram para vender marmitas.</p><p class="bonus-price"><s>R$ 24,90</s> <span class="bonus-free">✓ GRÁTIS HOJE</span></p></div></article>
+<article class="bonus-card"><span class="bonus-label">BÔNUS 4</span><img src="./assets/img/bonus-7k.webp" width="400" height="566" loading="lazy" decoding="async" alt="Capa do bônus Estratégias para Chegar aos R$ 7.000 por Mês"><div><h3>Estratégias para Chegar aos R$ 7.000 por Mês</h3><p>Como transformar pedidos avulsos em clientes fixos.</p><p class="bonus-price"><s>R$ 29,90</s> <span class="bonus-free">✓ GRÁTIS HOJE</span></p></div></article>
 </div>
-<p class="bonus-total">Valor total dos bônus: <s>R$ 109,60</s><br>Grátis no Plano Completo</p>
+<p class="bonus-total">💚 VALOR TOTAL DOS BÔNUS: <s>R$ 109,60</s> → TUDO GRÁTIS HOJE!</p>
 </div></section>
 <!-- BLOCO 08 -->
 <section id="oferta" class="dark"><div class="container">
@@ -262,7 +268,6 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
 <li><span class="mark" aria-hidden="true">✔</span><span>Guia 2 — Congelar do Jeito Certo</span></li>
 <li class="off"><span class="mark" aria-hidden="true">–</span><span>Guia 3 — Quanto Cobrar</span></li>
 <li class="off"><span class="mark" aria-hidden="true">–</span><span>Guia 4 — Os Primeiros 10 Clientes em 7 dias</span></li>
-<li class="off"><span class="mark" aria-hidden="true">–</span><span>4 bônus exclusivos do Plano Completo</span></li>
 <li><span class="mark" aria-hidden="true">✔</span><span>Acesso imediato no WhatsApp e e-mail</span></li>
 <li><span class="mark" aria-hidden="true">✔</span><span>15 dias de garantia</span></li>
 </ul>
@@ -280,7 +285,7 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
 <li><span class="mark" aria-hidden="true">✔</span><span>15 dias de garantia</span></li>
 </ul>
 <div class="offer-bonus"><h4>4 bônus exclusivos</h4><ul>
-<li>🎁 Marmitas Fit Low Carb e Alta Proteína</li>
+<li>🎁 Marmitas Fitness para Vender em Academias</li>
 <li>🎁 Saladas de Pote Gourmet para Vender</li>
 <li>🎁 Perfil que Vende Todos os Dias</li>
 <li>🎁 Estratégias para Chegar aos R$ 7.000 por Mês</li>
@@ -335,7 +340,7 @@ footer{background:var(--footerBg);color:var(--footerText);font-size:14px;padding
 <img class="mockup" src="./assets/img/mockup-4-guias.webp" width="768" height="576" loading="lazy" decoding="async" alt="Mockup oficial dos quatro guias do Manual Marmita Lucrativa">
 <h2>Que tal dar o <span class="accent">primeiro passo hoje?</span></h2>
 <p>Todo mundo precisa comer todo dia, e cada vez mais gente chega em casa sem tempo de cozinhar. Você pode transformar isso em uma renda extra, feita na sua própria cozinha.</p>
-<p>Você escolhe o Plano Básico, com o Guia 1 e o Guia 2 por R$ 10,00, ou o Plano Completo, com os 4 guias e os 4 bônus por R$ 19,90. Os bônus entram só no Plano Completo. Os dois são pagamento único e têm 15 dias de garantia. Toque no botão abaixo e comece hoje.</p>
+<p>Você escolhe o Plano Básico, com o Guia 1 e o Guia 2 por R$ 10,00, ou o Plano Completo, com os 4 guias e os 4 bônus por R$ 19,90. Os dois são pagamento único e têm 15 dias de garantia. Toque no botão abaixo e comece hoje.</p>
 <a class="cta" href="#oferta" data-scroll-oferta>QUERO O MANUAL MARMITA LUCRATIVA</a>
 <p class="small">🔒 Pagamento 100% seguro · 📲 Acesso imediato no WhatsApp e e-mail · ✅ 15 dias de garantia</p>
 </div></section>
